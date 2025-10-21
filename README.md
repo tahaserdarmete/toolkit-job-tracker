@@ -1,17 +1,27 @@
-# React + Vite
+# 💼 Job Tracker App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Job Tracker is a web application developed to manage job applications in an organized manner.
 
-Currently, two official plugins are available:
+Users can add, edit, and delete applications, and track and categorize them by "accepted," "rejected," "pending," and "interview" status.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Features
 
-## React Compiler
+- Adding new job applications
+- Editing and deleting applications
+- Filtering applications by status
+- Notification system (React Toastify)
+- Data management with Mock API (JSON Server)
+- User-friendly and modern interface
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🛠️ Technologies Used
 
-## Expanding the ESLint configuration
+- React, React Router DOM, Sass
+- Redux Toolkit, React Redux
+- JSON Server
+- Axios
+- Lucide React
+- React Toastify
+- Vite, ESLint
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
-# toolkit-job-tracker
+## 📸 ScreenShot
+<img src="toolkit-job-tracker.gif" />
